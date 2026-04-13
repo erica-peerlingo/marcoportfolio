@@ -1,0 +1,6 @@
+<svg width="800" height="800" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="800" rx="400" fill="#141822"/>
+  <circle cx="400" cy="300" r="120" fill="#2D3448"/>
+  <path d="M190 690C220 560 300 500 400 500C500 500 580 560 610 690" fill="#2D3448"/>
+  <text x="400" y="760" text-anchor="middle" fill="#8C93A8" font-size="26" font-family="Arial, sans-serif">Replace with headshot</text>
+</svg>
